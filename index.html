@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://kortonit-coop-dev.github.io/ratopia-coop/">
+  <meta http-equiv="refresh" content="0; url=https://kortonit-coop-dev.github.io/ratopia-coop/">
+  <title>Ратопия Кооп (Ratopia Co-op Mod) — Переход</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-light: #faf8f5;
+      --text-light: #1e1b18;
+      --accent-light: #9a4a00;
+      --bg-dark: #141210;
+      --text-dark: #f4efe8;
+      --accent-dark: #ffb454;
+      --bg: var(--bg-light);
+      --text: var(--text-light);
+      --accent: var(--accent-light);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --text: var(--text-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      padding: 1.5rem;
+      text-align: center;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+  <script>
+    window.location.replace("https://kortonit-coop-dev.github.io/ratopia-coop/");
+  </script>
+</head>
+<body>
+  <main>
+    <h1>Ратопия Кооп (Ratopia Co-op Mod)</h1>
+    <p>Переход на страницу проекта: <a href="https://kortonit-coop-dev.github.io/ratopia-coop/">https://kortonit-coop-dev.github.io/ratopia-coop/</a></p>
+  </main>
+</body>
+</html>
